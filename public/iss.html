@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrovia - ISS Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Astrovia</h1>
+        <p>Your daily window to the cosmos</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Upcoming Events</a>
+        <a href="iss.html" class="active">ISS Tracker</a>
+    </nav>
+
+    <section class="content-section">
+        <h2>Local Sky Events</h2>
+        <p>Enter your city to find upcoming ISS flyovers.</p>
+        <div id="location-form">
+            <input type="text" id="city-input" placeholder="e.g., Pandharpur, London">
+            <button id="location-submit">Find Events</button>
+        </div>
+        <div id="iss-container">
+            </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
